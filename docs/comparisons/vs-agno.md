@@ -31,12 +31,12 @@ Pydantic AI is one part of a stack: the [Harness SDK](https://pydantic.dev/docs/
 | Planning | Task mode for teams; goal and plan tracking for agents with [session context](https://docs.agno.com/learning/stores/session-context#planning-mode) | [Planning](https://pydantic.dev/docs/ai/harness/planning/) |
 | Skills | Yes | [Skills](https://pydantic.dev/docs/ai/harness/skills/) |
 | Memory | Yes | [Memory](https://pydantic.dev/docs/ai/harness/memory/) |
-| Compaction | History window, session summaries | [Compaction](../capabilities/compaction.md) |
+| Compaction | Summary compaction of older turns with the recent tail kept and the rest archived and searchable; also a history window and session summaries | [Compaction](../capabilities/compaction.md) |
 | Guardrails | Yes | [Guardrails](https://pydantic.dev/docs/ai/harness/guardrails/) |
-| Code sandboxes | Yes | [Your machine, SSH and 13 sandboxes](../workspace.md#supported-workspaces), with per-path [authority](../workspace-custom.md#path-authority) |
+| Code sandboxes | Yes | [Your machine, SSH and 14 sandboxes](../workspace.md#supported-workspaces), with per-path [authority](../workspace-custom.md#path-authority) |
 | Browser use | Yes | [Web & research](https://pydantic.dev/docs/ai/harness/#web--research), and [computer use](../harness/computer-use.md) on a desktop in 11 sandboxes |
 
-*Last checked: 2026-12-22*
+*Last checked: 2027-01-01*
 
 ## Sources
 

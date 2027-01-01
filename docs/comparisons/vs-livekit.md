@@ -102,7 +102,7 @@ async def summarize_call(session: AgentSession) -> CallSummary:
 
 Pydantic AI merges consecutive requests or responses, such as a spoken reply followed by a tool call, before sending the history to the model. Agent handoffs and configuration updates in the LiveKit history have no Pydantic AI equivalent and are skipped.
 
-*Last checked: 2026-12-22*
+*Last checked: 2027-01-01*
 
 ## Sources
 

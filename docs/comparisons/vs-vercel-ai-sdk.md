@@ -33,14 +33,14 @@ Pydantic AI is one part of a stack: the [Harness SDK](https://pydantic.dev/docs/
 | Memory | Yes (Eve) | [Memory](https://pydantic.dev/docs/ai/harness/memory/) |
 | Compaction | Yes (Eve); `pruneMessages` in the SDK | [Compaction](../capabilities/compaction.md) |
 | Guardrails | Yes | [Guardrails](https://pydantic.dev/docs/ai/harness/guardrails/) |
-| Code sandboxes | Yes (experimental) | [Your machine, SSH and 13 sandboxes](../workspace.md#supported-workspaces), with per-path [authority](../workspace-custom.md#path-authority) |
+| Code sandboxes | Yes (experimental) | [Your machine, SSH and 14 sandboxes](../workspace.md#supported-workspaces), with per-path [authority](../workspace-custom.md#path-authority) |
 | Browser use | No | [Web & research](https://pydantic.dev/docs/ai/harness/#web--research), and [computer use](../harness/computer-use.md) on a desktop in 11 sandboxes |
 
 ## Using them together
 
 These are not exclusive. Keep your Vercel AI SDK frontend and run a Pydantic AI backend behind it: [`VercelAIAdapter`](../ui/vercel-ai.md) speaks the Vercel AI Data Stream Protocol, so `useChat` and AI Elements render a Python agent's runs without frontend changes. [AG-UI](../ui/ag-ui.md) is the same deal for any AG-UI frontend.
 
-*Last checked: 2026-12-22*
+*Last checked: 2027-01-01*
 
 ## Sources
 
